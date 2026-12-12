@@ -1,0 +1,49 @@
+---
+source_email_from: Jonny Fry <jonny.fry@teamblockchain.co.uk>
+source_email_subject: Digital Bytes Intelligence Brief 11th December 2026 Do banks
+  need stablecoins?
+source_message_id: 1a265bcca0f640b9
+source_thread_id: 1a265bcca0f640b9
+original_filename: Weekly Intelligence Brief 11th December 2026.docx
+ingested_at: '2026-12-12T02:47:05+00:00'
+---
+
+**![](data:image/png;base64...)**
+
+**Weekly Intelligence Brief 11th December 2026**
+
+This week’s Digital Bytes Intelligence Brief looks at where digital money is becoming useful: AI agents can prepare purchases that Amex cardholders still approve, while Coutts and Lloyds show how tokenized bank deposits can buy money market fund units without a stablecoin. From blockchain-backed funding markets and home equity bonds to the EU’s digital euro agreement, the bigger question is whether faster settlement and wider access will translate into lower costs for businesses and households.
+
+[**ChatGPT Wallet Expands to More Amex Cardholders: AI Fills the Basket, but You Still Approve the Payment**](https://www.americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members/)[American Express](https://www.americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members/) is extending ChatGPT Wallet to eligible US ChatGPT Plus subscribers with access to OpenAI’s Dots agents, following an initial rollout to Pro users. The agent can browse stores and prepare an order, but the cardholder must review the final basket and approve every purchase before checkout. Tokenized payment credentials keep card details out of the agent’s hands.
+
+**Impact on individuals and companies’ business:** **For individuals**, this could save time comparing products while preserving the chance to catch a wrong item, unexpected delivery fee or unwanted subscription. **For companies**, AI agents could become a new sales channel, making accurate product listings, transparent pricing and straightforward returns more important. The rollout illustrates why keeping a human in the loop matters: asking an agent to find a product is not permission to buy it. The key is to make that approval meaningful, not another box to tick.
+
+[**Coutts Uses Tokenized Deposits to Buy a Franklin Templeton Money Market Fund. Do Banks Need Stablecoins?**](https://www.tokenizationinsight.com/post/coutts-franklin-templeton-tokenized-money-market-fund?utm_campaign=aed1b97e-9842-4e43-be08-85ba8bfa6141&utm_source=so&utm_medium=mail&cid=c4f73364-205b-4a67-91ba-cfa75d53588e) **-** Coutts used its own tokenized bank deposits to subscribe to a Franklin Templeton tokenized money market fund on a public blockchain. The UK proof of concept ran on Franklin Templeton’s Benji platform, with Archax providing infrastructure through Silent Data, from Applied Blockchain. The significance lies in connecting the cash and investment sides of the transaction without relying on a stablecoin.
+
+**Impact on business:** A commercial version could let treasury teams move surplus cash into funds sooner, reducing idle balances and manual reconciliation. Banks and asset managers could compete to offer integrated cash management rather than separate deposit and investment products. **Impact for the wider economy**, quicker access to liquidity could reduce the cash buffers firms need and free up working capital. But one subscription does not prove round-the-clock redemption or lower costs at scale. The test is whether different banks’ deposits and funds work together.
+
+[**Fund Tokenization Moves Beyond Pilots: Half of Surveyed Firms Have Deployed It, but Who Gets Access?**](https://www.apexgroup.com/media/xw4j3i04/apex-group_tokenisation-gaining-altitude.pdf) Half of the 100 fund management executives surveyed by Apex Group and Mergermarket say their firms have deployed tokenization, but only 17% report broad deployment. Broader investor access was the leading motivation, cited by 42%, while 63% identified wealthy individuals as the main source of demand. That gap matters: reaching more investors does not necessarily mean reaching ordinary savers.
+
+**Impact for asset managers**, tokenization could open distribution channels and make smaller subscriptions economical. But with 96% relying on external providers, managers must weigh integration costs and dependence on vendors against potential gains. **For the wider economy**, broader access to private credit and infrastructure funds could channel more savings toward businesses and projects that need capital. A digital wrapper, however, does not make an illiquid asset liquid. The test is whether new investors can enter and exit on transparent terms at scale.
+
+[**Lloyds Launches Corporate Blockchain Wallet: Can Tokenized Deposits Rival Stablecoins?**](https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients?googsrc=ai-uk)
+
+Lloyds has launched a digital asset wallet for selected corporate and institutional clients. They can turn deposits held at Lloyds into tokenized deposits and use them to buy and sell tokenized money market funds. The wallet operates on a public blockchain with privacy features that shield client holdings and trades. Cash and fund units change hands together, reducing the risk that one side delivers before the other.
+
+**Impact for businesses**, the wallet could simplify how treasury teams invest surplus cash without relying on a stablecoin. Lloyds sees programmable payments and using tokenized investments as collateral as possibilities, not launch features. **For the wider economy**, faster settlement could free working capital and make UK markets more competitive. The gains will depend on whether deposits, funds and wallets from different providers can work together without forcing firms to maintain separate pools of cash.
+
+[**LSEG and Broadridge Bring Digital Cash to Blockchain Repo: Can Collateral Work Around the Clock?**](https://www.lseg.com/en/media-centre/press-releases/2026/lseg-and-broadridge-announce-strategic-collaboration-to-advance-onchain-capital-markets)LSEG and Broadridge plan to connect Digital Settlement House to Broadridge’s distributed ledger repo platform. Repo lets firms borrow cash against securities, and the platform averaged $397 billion in daily repo volume in November. That figure describes existing activity, not cash already settled through the new link. For businesses, access to cash settlement outside conventional hours could help dealers move collateral and fund positions without waiting for banking cutoffs. AI could help treasury teams forecast liquidity needs, but payment and collateral instructions should remain subject to defined permissions and checks.
+
+**Impact on business and the wider economy:** Better use of collateral could reduce the cash firms hold against timing gaps, making wholesale funding more efficient. The gain depends on whether the integration works across institutions under stress. Faster settlement can shift pressure to funding desks operating outside normal hours.
+
+[**Figure’s $261 Million Home Equity Deal: Can Blockchain Bonds Make Household Credit Cheaper?**](https://www.newmediawire.com/news/navra-brings-institutional-custody-and-on-chain-financing-to-the-first-aaa-rated-bonds-issued-on-chain-7091866)Navra says institutional investors used its platform to receive, hold and finance AAA-rated bonds issued directly on a blockchain. The bonds formed part of Figure’s $261 million securitisation of home equity lines of credit. That total describes the deal, not the amount financed through Navra. AI could help analysts flag unusual loan performance, but neither automated analysis nor blockchain records remove the need to check underwriting and collateral quality.
+
+**Impact on business and the wider economy:** Linking custody and financing could reduce administrative work and make it easier to borrow against eligible securities. More efficient securitisation could widen funding for household credit if savings reach borrowers. It could also make risks harder to spot if investors equate operational efficiency with safer loans. The next test is whether more lenders and investors adopt the process without weakening scrutiny of underlying assets.
+
+[**EU Agrees Digital Euro Framework: Could Public Money Compete at the Online Checkout?**](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/) The EU Council and European Parliament have reached political agreement on a legal framework for the digital euro and measures to safeguard access to cash. The agreement is not an issuance decision. It brings a public digital payment option closer to becoming a practical alternative for consumers and merchants. AI shopping agents might eventually use such a payment option, but the deal does not authorise autonomous spending or settle questions about consent and refunds.
+
+**Impact on business and the wider economy:** A common payment method could increase competition at checkout, although integration costs and consumer uptake will determine whether merchants’ benefit. A digital euro could reduce dependence on overseas payment networks while preserving access to public money. Its appeal will rest on privacy, ease of use and whether it solves problems existing payment services leave unresolved for households and businesses.
+
+The above has been written carefully to bring attention to developments in the Blockchain and Digital Asset sectors, but readers are recommended to take professional advice before taking any action based on any of the links and information above. TeamBlockchain Ltd does not take any responsibility for any action that may or may not be taken, loss or gain on receiving these articles.
+
+[www.TeamBlockchain.net](http://www.TeamBlockchain.net)
